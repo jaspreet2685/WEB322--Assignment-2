@@ -1,0 +1,22 @@
+{
+  "name": "web-ass1",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js",
+  "tw:build": "tailwindcss -i ./public/css/tailwind.css -o ./public/css/main.css"
+},
+  "author": "Jaspreet Kaur",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/typography": "^0.5.19",
+    "daisyui": "^5.4.7",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "tailwindcss": "^4.1.17"
+  }
+}
